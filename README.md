@@ -1,0 +1,1 @@
+An independent, open-source compatibility patcher for legacy SPT mods, built using MIT-licensed CommonLib. Repairs animations, audio, shaders, inventory previews, and ADS issues. No original mods or assets are distributed. Users must obtain their own copies directly from the original creators before applying the patcher.
